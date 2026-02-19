@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Pro Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="logo">☁</div>
+        <div>
+          <h1>Weather Pro</h1>
+          <p>Live Weather Dashboard</p>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Search city (Ex: Kurnool, Hyderabad)..." />
+        <button id="searchBtn">Search</button>
+      </div>
+    </header>
+
+    <!-- Status -->
+    <p id="statusText" class="status"></p>
+
+    <!-- Dashboard -->
+    <main class="dashboard hidden" id="weatherCard">
+
+      <!-- Main Card -->
+      <section class="card main-card">
+        <div class="left">
+          <p class="tag">Current Weather</p>
+          <h2 id="cityName">—</h2>
+          <p id="dateText" class="date">—</p>
+
+          <div class="temp-row">
+            <div class="temp">
+              <span id="temp">—</span>
+            </div>
+
+            <div class="desc">
+              <img id="weatherIcon" src="" alt="Weather Icon" />
+              <div>
+                <p id="condition" class="condition">—</p>
+                <p id="feelsLike" class="small">Feels like —</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="pill">
+            <p class="pill-title">Min / Max</p>
+            <p id="minMax" class="pill-value">—</p>
+          </div>
+
+          <div class="pill">
+            <p class="pill-title">UV Index</p>
+            <p id="uvIndex" class="pill-value">—</p>
+          </div>
+
+          <div class="pill">
+            <p class="pill-title">Cloud</p>
+            <p id="cloud" class="pill-value">—</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Grid -->
+      <section class="card stats-card">
+        <div class="stat">
+          <p class="stat-title">Humidity</p>
+          <p id="humidity" class="stat-value">—</p>
+        </div>
+
+        <div class="stat">
+          <p class="stat-title">Wind</p>
+          <p id="wind" class="stat-value">—</p>
+        </div>
+
+        <div class="stat">
+          <p class="stat-title">Pressure</p>
+          <p id="pressure" class="stat-value">—</p>
+        </div>
+
+        <div class="stat">
+          <p class="stat-title">Visibility</p>
+          <p id="visibility" class="stat-value">—</p>
+        </div>
+
+        <div class="stat">
+          <p class="stat-title">Sunrise</p>
+          <p id="sunrise" class="stat-value">—</p>
+        </div>
+
+        <div class="stat">
+          <p class="stat-title">Sunset</p>
+          <p id="sunset" class="stat-value">—</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p>Powered by WeatherAPI.com</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
